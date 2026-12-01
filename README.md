@@ -6,4 +6,5 @@ This is a github account I created for non-minecraft things. You'll find me work
 ![](https://github.com/JJWRoeloffs/github-stats/blob/generated/overview.svg#gh-light-mode-only)
 ![](https://github.com/JJWRoeloffs/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 ![](https://github.com/JJWRoeloffs/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+
 [Graphs created by `jstrieb/github-stats`.](https://github.com/jstrieb/github-stats)
